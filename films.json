@@ -1,532 +1,49 @@
 {
   "cinema": "Le Grand Palace",
   "city": "Les Sables-d’Olonne",
-  "lastChecked": "2026-11-25",
-  "weekLabel": "Programme actualisé le 25/11/2026",
+  "lastChecked": "2026-12-02",
+  "weekLabel": "Programme actualisé le 02/12/2026",
   "films": [
-    {
-      "id": "moulin",
-      "title": "Moulin",
-      "genre": "Histoire, Drame, Biopic, Guerre, Biographie",
-      "duration": "2 h 14",
-      "director": "Lászlo Nemes",
-      "press": "3,3",
-      "audience": "3,6",
-      "synopsis": "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu’il tente de réunifier les forces de l’Armée Secrète Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence. Le destin de la France libre en dépend.",
-      "sessions": {
-        "2026-11-29": [
-          "16:30"
-        ]
-      },
-      "sessionVersions": {
-        "2026-11-29": {
-          "16:30": "VF"
-        }
-      },
-      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRLXIDH/YUNFORSL.webp",
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020311.html",
-      "posterNote": "Affiche du film (billetterie)"
-    },
-    {
-      "id": "karma",
-      "title": "Karma",
-      "genre": "Thriller, Drame, Suspense",
-      "duration": "2 h 20",
-      "director": "Guillaume Canet",
-      "press": "3,0",
-      "audience": "4,0",
-      "synopsis": "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans une communauté religieuse dans laquelle elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police.",
-      "sessions": {
-        "2026-11-25": [
-          "14:30"
-        ],
-        "2026-11-26": [
-          "14:30"
-        ],
-        "2026-11-28": [
-          "14:30"
-        ],
-        "2026-11-29": [
-          "14:30"
-        ],
-        "2026-11-30": [
-          "14:30"
-        ],
-        "2026-12-01": [
-          "14:30"
-        ]
-      },
-      "sessionVersions": {
-        "2026-11-25": {
-          "14:30": "VF"
-        },
-        "2026-11-26": {
-          "14:30": "VF"
-        },
-        "2026-11-28": {
-          "14:30": "VF"
-        },
-        "2026-11-29": {
-          "14:30": "VF"
-        },
-        "2026-11-30": {
-          "14:30": "VF"
-        },
-        "2026-12-01": {
-          "14:30": "VF"
-        }
-      },
-      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FR6QVJU/EKMGQLKO.webp",
-      "posterNote": "Affiche du film (billetterie)"
-    },
-    {
-      "id": "malika",
-      "title": "Malika",
-      "genre": "Drame, Biopic, Biographie",
-      "duration": "1 h 30",
-      "director": "Mounia Meddour",
-      "press": "2,8",
-      "audience": "3,8",
-      "synopsis": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : d’un bidonville de Nanterre jusqu’au Théâtre du Châtelet. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
-      "sessions": {
-        "2026-11-25": [
-          "16:30",
-          "20:30"
-        ],
-        "2026-11-26": [
-          "16:30",
-          "20:30"
-        ],
-        "2026-11-27": [
-          "16:30"
-        ],
-        "2026-11-28": [
-          "16:30",
-          "20:30"
-        ],
-        "2026-11-29": [
-          "17:10",
-          "20:30"
-        ],
-        "2026-11-30": [
-          "16:30",
-          "20:30"
-        ],
-        "2026-12-01": [
-          "16:30"
-        ]
-      },
-      "sessionVersions": {
-        "2026-11-25": {
-          "16:30": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-26": {
-          "16:30": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-27": {
-          "16:30": "VF"
-        },
-        "2026-11-28": {
-          "16:30": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-29": {
-          "17:10": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-30": {
-          "16:30": "VF",
-          "20:30": "VF"
-        },
-        "2026-12-01": {
-          "16:30": "VF"
-        }
-      },
-      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FR61F7C/2I3EIO3Y.webp",
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018671.html",
-      "posterNote": "Affiche du film (billetterie)"
-    },
-    {
-      "id": "l-affaire-marie-claire",
-      "title": "L'Affaire Marie-Claire",
-      "genre": "Histoire, Drame, Thriller, Judiciaire, Biographie, Biopic",
-      "duration": "1 h 42",
-      "director": "Lauriane Escaffre, Yvo Muller",
-      "press": "3,2",
-      "audience": "4,1",
-      "synopsis": "Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre. Au nom de toutes.",
-      "sessions": {
-        "2026-11-26": [
-          "14:55"
-        ],
-        "2026-11-27": [
-          "14:50"
-        ],
-        "2026-11-30": [
-          "14:55"
-        ],
-        "2026-12-01": [
-          "14:55"
-        ]
-      },
-      "sessionVersions": {
-        "2026-11-26": {
-          "14:55": "VF"
-        },
-        "2026-11-27": {
-          "14:50": "VF"
-        },
-        "2026-11-30": {
-          "14:55": "VF"
-        },
-        "2026-12-01": {
-          "14:55": "VF"
-        }
-      },
-      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRITYIL/361FTO48.webp",
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=323550.html",
-      "posterNote": "Affiche du film (billetterie)"
-    },
-    {
-      "id": "camembert",
-      "title": "Camembert",
-      "genre": "Comédie",
-      "duration": "1 h 31",
-      "director": "Matthieu Rumani, Nicolas Slomka",
-      "press": "3,3",
-      "audience": "3,8",
-      "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Mais le clan Roussel n’est pas exactement comme les autres : France, l’impressionnante maîtresse de maison, est la directrice d’un prestigieux festival de photographie. Autour d’elle gravitent un amant tout aussi brillant et cultivé, un père professeur de philosophie, un fils journaliste, une sœur professeur aux beaux-arts et un neveu en prépa littéraire. Stan découvre alors la tradition familiale : à chaque anniversaire de France, on lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…",
-      "sessions": {
-        "2026-11-25": [
-          "16:55",
-          "20:30"
-        ],
-        "2026-11-26": [
-          "16:55",
-          "20:30"
-        ],
-        "2026-11-27": [
-          "16:55"
-        ],
-        "2026-11-28": [
-          "16:55",
-          "20:30"
-        ],
-        "2026-11-29": [
-          "15:05",
-          "16:55",
-          "20:30"
-        ],
-        "2026-11-30": [
-          "16:55",
-          "20:30"
-        ],
-        "2026-12-01": [
-          "16:55",
-          "20:30"
-        ]
-      },
-      "sessionVersions": {
-        "2026-11-25": {
-          "16:55": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-26": {
-          "16:55": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-27": {
-          "16:55": "VF"
-        },
-        "2026-11-28": {
-          "16:55": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-29": {
-          "15:05": "VF",
-          "16:55": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-30": {
-          "16:55": "VF",
-          "20:30": "VF"
-        },
-        "2026-12-01": {
-          "16:55": "VF",
-          "20:30": "VF"
-        }
-      },
-      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FR5SQOQ/F36L9J48.webp",
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=316136.html",
-      "posterNote": "Affiche du film (billetterie)"
-    },
-    {
-      "id": "ce-qui-nous-mene-a-toi",
-      "title": "Ce qui nous mène à toi",
-      "genre": "Drame",
-      "duration": "1 h 35",
-      "director": "Khalil Cherti",
-      "press": "3,8",
-      "audience": "4,0",
-      "synopsis": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est infertile. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
-      "sessions": {
-        "2026-11-25": [
-          "14:20"
-        ],
-        "2026-11-28": [
-          "14:20"
-        ],
-        "2026-11-29": [
-          "14:20"
-        ]
-      },
-      "sessionVersions": {
-        "2026-11-25": {
-          "14:20": "VF"
-        },
-        "2026-11-28": {
-          "14:20": "VF"
-        },
-        "2026-11-29": {
-          "14:20": "VF"
-        }
-      },
-      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRBLCMC/LUZ0BUG6.webp",
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037363.html",
-      "posterNote": "Affiche du film (billetterie)"
-    },
-    {
-      "id": "hunger-games-lever-de-soleil-sur-la-moisson",
-      "title": "Hunger Games : Lever de soleil sur la moisson",
-      "genre": "Action, Science-Fiction, Aventure, Drame, Fantastique",
-      "duration": "2 h 39",
-      "director": "Francis Lawrence",
-      "press": "3,0",
-      "audience": "3,8",
-      "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène.",
-      "sessions": {
-        "2026-11-25": [
-          "14:00",
-          "16:10",
-          "19:50"
-        ],
-        "2026-11-26": [
-          "16:10",
-          "19:50"
-        ],
-        "2026-11-27": [
-          "14:15",
-          "19:00"
-        ],
-        "2026-11-28": [
-          "14:00",
-          "16:10",
-          "19:50"
-        ],
-        "2026-11-29": [
-          "16:10",
-          "19:50"
-        ],
-        "2026-11-30": [
-          "16:10",
-          "19:50"
-        ],
-        "2026-12-01": [
-          "16:10",
-          "19:50"
-        ]
-      },
-      "sessionVersions": {
-        "2026-11-25": {
-          "14:00": "VF",
-          "16:10": "VF",
-          "19:50": "VF"
-        },
-        "2026-11-26": {
-          "16:10": "VF",
-          "19:50": "VOST"
-        },
-        "2026-11-27": {
-          "14:15": "VF",
-          "19:00": "VF"
-        },
-        "2026-11-28": {
-          "14:00": "VF",
-          "16:10": "VF",
-          "19:50": "VF"
-        },
-        "2026-11-29": {
-          "16:10": "VF",
-          "19:50": "VF"
-        },
-        "2026-11-30": {
-          "16:10": "VF",
-          "19:50": "VOST"
-        },
-        "2026-12-01": {
-          "16:10": "VF",
-          "19:50": "VF"
-        }
-      },
-      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRN9L1N/MZMKYBYJ.webp",
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004528.html",
-      "posterNote": "Affiche du film (billetterie)"
-    },
     {
       "id": "scrooge",
       "title": "Scrooge",
-      "genre": "Fantastique, Drame, Horreur, Aventure",
+      "genre": "Fantastique, Drame, Comédie, Aventure",
       "duration": "1 h 55",
       "director": "Ti West",
       "press": "2,4",
-      "audience": "3,8",
+      "audience": "3,7",
       "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
       "sessions": {
-        "2026-11-25": [
-          "14:10",
-          "16:20"
+        "2026-12-02": [
+          "16:15"
         ],
-        "2026-11-26": [
-          "14:10",
-          "16:20"
+        "2026-12-04": [
+          "16:15"
         ],
-        "2026-11-27": [
-          "14:10",
-          "16:20"
+        "2026-12-05": [
+          "16:15"
         ],
-        "2026-11-28": [
-          "14:10",
-          "16:20"
-        ],
-        "2026-11-29": [
-          "14:10",
-          "16:20"
-        ],
-        "2026-11-30": [
-          "14:10",
-          "16:20"
-        ],
-        "2026-12-01": [
-          "14:10",
-          "16:20"
+        "2026-12-08": [
+          "16:15"
         ]
       },
       "sessionVersions": {
-        "2026-11-25": {
-          "14:10": "VF",
-          "16:20": "VF"
+        "2026-12-02": {
+          "16:15": "VF"
         },
-        "2026-11-26": {
-          "14:10": "VF",
-          "16:20": "VF"
+        "2026-12-04": {
+          "16:15": "VF"
         },
-        "2026-11-27": {
-          "14:10": "VF",
-          "16:20": "VF"
+        "2026-12-05": {
+          "16:15": "VF"
         },
-        "2026-11-28": {
-          "14:10": "VF",
-          "16:20": "VF"
-        },
-        "2026-11-29": {
-          "14:10": "VF",
-          "16:20": "VF"
-        },
-        "2026-11-30": {
-          "14:10": "VF",
-          "16:20": "VF"
-        },
-        "2026-12-01": {
-          "14:10": "VF",
-          "16:20": "VF"
+        "2026-12-08": {
+          "16:15": "VF"
         }
       },
       "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
       "poster": "https://images.monnaie-services.com/movie_poster/120/FRCTAY1/XK4A3AMM.webp",
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034007.html",
-      "posterNote": "Affiche du film (billetterie)"
-    },
-    {
-      "id": "jupiter",
-      "title": "Jupiter",
-      "genre": "Thriller, Drame, Suspense",
-      "duration": "1 h 27",
-      "director": "Alexandre Smia",
-      "press": "3,4",
-      "audience": "3,7",
-      "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
-      "sessions": {
-        "2026-11-25": [
-          "14:20",
-          "20:30"
-        ],
-        "2026-11-26": [
-          "14:20",
-          "20:30"
-        ],
-        "2026-11-27": [
-          "14:20",
-          "19:00"
-        ],
-        "2026-11-28": [
-          "14:20",
-          "20:30"
-        ],
-        "2026-11-29": [
-          "14:20",
-          "20:30"
-        ],
-        "2026-11-30": [
-          "14:20",
-          "20:30"
-        ],
-        "2026-12-01": [
-          "14:20",
-          "20:30"
-        ]
-      },
-      "sessionVersions": {
-        "2026-11-25": {
-          "14:20": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-26": {
-          "14:20": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-27": {
-          "14:20": "VF",
-          "19:00": "VF"
-        },
-        "2026-11-28": {
-          "14:20": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-29": {
-          "14:20": "VF",
-          "20:30": "VF"
-        },
-        "2026-11-30": {
-          "14:20": "VF",
-          "20:30": "VF"
-        },
-        "2026-12-01": {
-          "14:20": "VF",
-          "20:30": "VF"
-        }
-      },
-      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRE4NP7/6ORFV2XR.webp",
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022995.html",
       "posterNote": "Affiche du film (billetterie)"
     },
     {
@@ -539,66 +56,157 @@
       "audience": "2,9",
       "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes.  Comment s’accorder pour brûler maman ?",
       "sessions": {
-        "2026-11-25": [
-          "14:10",
-          "20:30"
+        "2026-12-02": [
+          "16:40"
         ],
-        "2026-11-26": [
-          "14:10",
-          "20:30"
+        "2026-12-03": [
+          "16:40"
         ],
-        "2026-11-27": [
-          "14:10"
+        "2026-12-04": [
+          "16:40"
         ],
-        "2026-11-28": [
-          "14:10",
-          "20:30"
+        "2026-12-05": [
+          "16:40"
         ],
-        "2026-11-29": [
-          "14:10",
-          "20:30"
+        "2026-12-06": [
+          "16:40"
         ],
-        "2026-11-30": [
-          "14:10",
-          "20:30"
+        "2026-12-07": [
+          "16:40"
         ],
-        "2026-12-01": [
-          "14:10",
-          "20:30"
+        "2026-12-08": [
+          "16:40"
         ]
       },
       "sessionVersions": {
-        "2026-11-25": {
-          "14:10": "VF",
-          "20:30": "VF"
+        "2026-12-02": {
+          "16:40": "VF"
         },
-        "2026-11-26": {
-          "14:10": "VF",
-          "20:30": "VF"
+        "2026-12-03": {
+          "16:40": "VF"
         },
-        "2026-11-27": {
-          "14:10": "VF"
+        "2026-12-04": {
+          "16:40": "VF"
         },
-        "2026-11-28": {
-          "14:10": "VF",
-          "20:30": "VF"
+        "2026-12-05": {
+          "16:40": "VF"
         },
-        "2026-11-29": {
-          "14:10": "VF",
-          "20:30": "VF"
+        "2026-12-06": {
+          "16:40": "VF"
         },
-        "2026-11-30": {
-          "14:10": "VF",
-          "20:30": "VF"
+        "2026-12-07": {
+          "16:40": "VF"
         },
-        "2026-12-01": {
-          "14:10": "VF",
-          "20:30": "VF"
+        "2026-12-08": {
+          "16:40": "VF"
         }
       },
       "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
       "poster": "https://images.monnaie-services.com/movie_poster/120/FRAVK3D/73YO02XR.webp",
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039483.html",
+      "posterNote": "Affiche du film (billetterie)"
+    },
+    {
+      "id": "jupiter",
+      "title": "Jupiter",
+      "genre": "Thriller, Drame, Suspense",
+      "duration": "1 h 27",
+      "director": "Alexandre Smia",
+      "press": "3,4",
+      "audience": "3,6",
+      "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
+      "sessions": {
+        "2026-12-02": [
+          "16:00",
+          "20:30"
+        ],
+        "2026-12-03": [
+          "16:00",
+          "20:30"
+        ],
+        "2026-12-04": [
+          "16:00",
+          "20:30"
+        ],
+        "2026-12-05": [
+          "16:00",
+          "20:30"
+        ],
+        "2026-12-06": [
+          "16:00",
+          "20:30"
+        ],
+        "2026-12-07": [
+          "16:00",
+          "20:30"
+        ],
+        "2026-12-08": [
+          "16:00",
+          "20:30"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-02": {
+          "16:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-03": {
+          "16:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-04": {
+          "16:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-05": {
+          "16:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-06": {
+          "16:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-07": {
+          "16:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-08": {
+          "16:00": "VF",
+          "20:30": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FRE4NP7/6ORFV2XR.webp",
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022995.html",
+      "posterNote": "Affiche du film (billetterie)"
+    },
+    {
+      "id": "karma",
+      "title": "Karma",
+      "genre": "Thriller, Drame, Suspense",
+      "duration": "2 h 20",
+      "director": "Guillaume Canet",
+      "press": "3,0",
+      "audience": "4,0",
+      "synopsis": "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans une communauté religieuse dans laquelle elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police.",
+      "sessions": {
+        "2026-12-03": [
+          "14:30"
+        ],
+        "2026-12-05": [
+          "14:30"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-03": {
+          "14:30": "VF"
+        },
+        "2026-12-05": {
+          "14:30": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FR6QVJU/EKMGQLKO.webp",
       "posterNote": "Affiche du film (billetterie)"
     },
     {
@@ -611,77 +219,71 @@
       "audience": null,
       "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…",
       "sessions": {
-        "2026-11-25": [
-          "14:35",
+        "2026-12-02": [
+          "14:00",
+          "17:00"
+        ],
+        "2026-12-03": [
+          "14:00",
+          "17:00"
+        ],
+        "2026-12-04": [
+          "14:00",
           "17:00",
           "20:00"
         ],
-        "2026-11-26": [
-          "14:35",
+        "2026-12-05": [
+          "14:00",
           "17:00",
-          "20:00"
+          "20:01"
         ],
-        "2026-11-27": [
-          "14:35",
-          "16:50",
-          "19:00"
-        ],
-        "2026-11-28": [
-          "14:35",
+        "2026-12-06": [
+          "14:00",
           "17:00",
-          "20:00"
+          "20:01"
         ],
-        "2026-11-29": [
-          "14:35",
-          "17:00",
-          "20:00"
+        "2026-12-07": [
+          "14:00",
+          "17:00"
         ],
-        "2026-11-30": [
-          "14:35",
+        "2026-12-08": [
+          "14:00",
           "17:00",
-          "20:00"
-        ],
-        "2026-12-01": [
-          "14:35",
-          "17:00",
-          "20:00"
+          "20:01"
         ]
       },
       "sessionVersions": {
-        "2026-11-25": {
-          "14:35": "VF",
+        "2026-12-02": {
+          "14:00": "VF",
+          "17:00": "VF"
+        },
+        "2026-12-03": {
+          "14:00": "VF",
+          "17:00": "VF"
+        },
+        "2026-12-04": {
+          "14:00": "VF",
           "17:00": "VF",
           "20:00": "VF"
         },
-        "2026-11-26": {
-          "14:35": "VF",
+        "2026-12-05": {
+          "14:00": "VF",
           "17:00": "VF",
-          "20:00": "VF"
+          "20:01": "VF"
         },
-        "2026-11-27": {
-          "14:35": "VF",
-          "16:50": "VF",
-          "19:00": "VF"
-        },
-        "2026-11-28": {
-          "14:35": "VF",
+        "2026-12-06": {
+          "14:00": "VF",
           "17:00": "VF",
-          "20:00": "VF"
+          "20:01": "VF"
         },
-        "2026-11-29": {
-          "14:35": "VF",
-          "17:00": "VF",
-          "20:00": "VF"
+        "2026-12-07": {
+          "14:00": "VF",
+          "17:00": "VF"
         },
-        "2026-11-30": {
-          "14:35": "VF",
+        "2026-12-08": {
+          "14:00": "VF",
           "17:00": "VF",
-          "20:00": "VF"
-        },
-        "2026-12-01": {
-          "14:35": "VF",
-          "17:00": "VF",
-          "20:00": "VF"
+          "20:01": "VF"
         }
       },
       "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
@@ -698,62 +300,62 @@
       "audience": null,
       "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite.",
       "sessions": {
-        "2026-11-25": [
-          "16:00",
+        "2026-12-02": [
+          "14:35",
           "20:30"
         ],
-        "2026-11-26": [
-          "16:00",
+        "2026-12-03": [
+          "14:35",
           "20:30"
         ],
-        "2026-11-27": [
-          "16:00",
-          "19:00"
-        ],
-        "2026-11-28": [
-          "16:00",
+        "2026-12-04": [
+          "14:35",
           "20:30"
         ],
-        "2026-11-29": [
-          "16:00",
+        "2026-12-05": [
+          "14:35",
           "20:30"
         ],
-        "2026-11-30": [
-          "16:00",
+        "2026-12-06": [
+          "14:35",
           "20:30"
         ],
-        "2026-12-01": [
-          "16:00",
+        "2026-12-07": [
+          "14:35",
+          "20:30"
+        ],
+        "2026-12-08": [
+          "14:35",
           "20:30"
         ]
       },
       "sessionVersions": {
-        "2026-11-25": {
-          "16:00": "VF",
+        "2026-12-02": {
+          "14:35": "VF",
           "20:30": "VF"
         },
-        "2026-11-26": {
-          "16:00": "VF",
+        "2026-12-03": {
+          "14:35": "VF",
           "20:30": "VF"
         },
-        "2026-11-27": {
-          "16:00": "VF",
-          "19:00": "VF"
-        },
-        "2026-11-28": {
-          "16:00": "VF",
+        "2026-12-04": {
+          "14:35": "VF",
           "20:30": "VF"
         },
-        "2026-11-29": {
-          "16:00": "VF",
+        "2026-12-05": {
+          "14:35": "VF",
           "20:30": "VF"
         },
-        "2026-11-30": {
-          "16:00": "VF",
+        "2026-12-06": {
+          "14:35": "VF",
           "20:30": "VF"
         },
-        "2026-12-01": {
-          "16:00": "VF",
+        "2026-12-07": {
+          "14:35": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-08": {
+          "14:35": "VF",
           "20:30": "VF"
         }
       },
@@ -762,91 +364,422 @@
       "posterNote": "Affiche du film (billetterie)"
     },
     {
-      "id": "wild-horse-nine",
-      "title": "Wild Horse Nine",
-      "genre": "Thriller, Comédie, Drame, Crime, Policier",
-      "duration": "1 h 57",
-      "director": "Martin McDonagh",
-      "press": "3,8",
-      "audience": "3,9",
-      "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…",
+      "id": "malika",
+      "title": "Malika",
+      "genre": "Drame, Biopic, Biographie",
+      "duration": "1 h 30",
+      "director": "Mounia Meddour",
+      "press": "2,8",
+      "audience": "3,8",
+      "synopsis": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : d’un bidonville de Nanterre jusqu’au Théâtre du Châtelet. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
       "sessions": {
-        "2026-11-26": [
-          "14:00"
+        "2026-12-02": [
+          "16:15"
         ],
-        "2026-11-27": [
-          "14:00"
+        "2026-12-03": [
+          "16:15"
         ],
-        "2026-11-30": [
-          "14:00"
+        "2026-12-04": [
+          "16:15"
         ],
-        "2026-12-01": [
-          "14:00"
+        "2026-12-06": [
+          "16:15"
+        ],
+        "2026-12-07": [
+          "16:15"
+        ],
+        "2026-12-08": [
+          "16:15"
         ]
       },
       "sessionVersions": {
-        "2026-11-26": {
-          "14:00": "VF"
+        "2026-12-02": {
+          "16:15": "VF"
         },
-        "2026-11-27": {
-          "14:00": "VF"
+        "2026-12-03": {
+          "16:15": "VF"
         },
-        "2026-11-30": {
-          "14:00": "VF"
+        "2026-12-04": {
+          "16:15": "VF"
         },
-        "2026-12-01": {
-          "14:00": "VF"
+        "2026-12-06": {
+          "16:15": "VF"
+        },
+        "2026-12-07": {
+          "16:15": "VF"
+        },
+        "2026-12-08": {
+          "16:15": "VF"
         }
       },
       "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRQ5S88/FWDY5ZH2.webp",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FR61F7C/2I3EIO3Y.webp",
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018671.html",
       "posterNote": "Affiche du film (billetterie)"
     },
     {
-      "id": "changer-l-eau-des-fleurs",
-      "title": "Changer l'eau des fleurs",
-      "genre": "Drame",
-      "duration": "2 h 12",
-      "director": "Jean-Pierre Jeunet",
-      "press": null,
-      "audience": null,
-      "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Un métier qui lui permet d'être auprès de la tombe de sa fille décédée des années plus tôt. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa  loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
+      "id": "camembert",
+      "title": "Camembert",
+      "genre": "Comédie",
+      "duration": "1 h 31",
+      "director": "Matthieu Rumani, Nicolas Slomka",
+      "press": "3,3",
+      "audience": "3,7",
+      "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Mais le clan Roussel n’est pas exactement comme les autres : France, l’impressionnante maîtresse de maison, est la directrice d’un prestigieux festival de photographie. Autour d’elle gravitent un amant tout aussi brillant et cultivé, un père professeur de philosophie, un fils journaliste, une sœur professeur aux beaux-arts et un neveu en prépa littéraire. Stan découvre alors la tradition familiale : à chaque anniversaire de France, on lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…",
       "sessions": {
-        "2026-11-27": [
-          "20:00"
+        "2026-12-02": [
+          "14:00",
+          "20:30"
+        ],
+        "2026-12-03": [
+          "14:00",
+          "20:30"
+        ],
+        "2026-12-04": [
+          "14:00",
+          "20:30"
+        ],
+        "2026-12-05": [
+          "14:00",
+          "20:30"
+        ],
+        "2026-12-06": [
+          "14:00",
+          "20:30"
+        ],
+        "2026-12-07": [
+          "14:00",
+          "20:30"
+        ],
+        "2026-12-08": [
+          "14:00",
+          "20:30"
         ]
       },
       "sessionVersions": {
-        "2026-11-27": {
-          "20:00": "VF"
+        "2026-12-02": {
+          "14:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-03": {
+          "14:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-04": {
+          "14:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-05": {
+          "14:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-06": {
+          "14:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-07": {
+          "14:00": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-08": {
+          "14:00": "VF",
+          "20:30": "VF"
         }
       },
       "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRSR6ZF/2IUZ05CQ.webp",
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FR5SQOQ/F36L9J48.webp",
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=316136.html",
       "posterNote": "Affiche du film (billetterie)"
     },
     {
-      "id": "casse-noisette-the-royal-ballet",
-      "title": "Casse-Noisette (The Royal Ballet)",
-      "genre": "Opera, Show, Familial",
-      "duration": "2 h 20",
-      "director": "Peter Wright",
+      "id": "hunger-games-la-ballade-du-serpent-et-de-l-oiseau-chanteur",
+      "title": "Hunger Games: la Ballade du serpent et de l'oiseau chanteur",
+      "genre": "Action, Science-Fiction, Aventure",
+      "duration": "2 h 37",
+      "director": "Francis Lawrence",
       "press": null,
       "audience": null,
-      "synopsis": "Lors d'une fête de Noël au coin du feu, la jeune Clara rencontre le mystérieux magicien Drosselmeyer, qui lui offre une figurine de casse-noisette. Après le départ des invités, alors que la maison est assoupie, Clara se faufile dans le salon pour chercher sa figurine. À sa place, elle trouve Drosselmeyer, qui l'embarque dans un périple magique au cœur d'un monde enchanté : des paysages fantastiques entre bourrasques de neige et friandises scintillantes où les jouets prennent vie et la magie ne s'endort jamais. Avec Peter Wright à la mise en scène, ce classique de Noël familial étincelle grâce à l'envolée merveilleuse de la partition de Tchaïkovski et à l'éclat et la grandeur des décors d'époque de Julia Trevelyan Oman.",
+      "synopsis": "Le jeune Coriolanus est le dernier espoir de sa lignée, la famille Snow autrefois riche et fière est aujourd’hui tombée en disgrâce dans un Capitole d'après-guerre. À l’approche des 10e Hunger Games, il est assigné à contrecœur à être le mentor de Lucy Gray Baird, un tribut originaire du District 12, le plus pauvre et le plus méprisé de Panem. Le charme de Lucy Gray ayant captivé le public, Snow y voit l’opportunité de changer son destin, et va s’allier à elle pour faire pencher le sort en sa faveur. Luttant contre ses instincts, déchiré entre le bien et le mal, Snow se lance dans une course contre la montre pour survivre et découvrir s’il deviendra finalement un oiseau chanteur ou un serpent.",
       "sessions": {
-        "2026-12-01": [
-          "20:15"
+        "2026-12-02": [
+          "14:00",
+          "19:50"
+        ],
+        "2026-12-03": [
+          "14:00",
+          "19:50"
+        ],
+        "2026-12-04": [
+          "14:00",
+          "19:50"
+        ],
+        "2026-12-05": [
+          "14:00",
+          "19:50"
+        ],
+        "2026-12-06": [
+          "14:00",
+          "19:50"
+        ],
+        "2026-12-07": [
+          "14:00",
+          "19:50"
+        ],
+        "2026-12-08": [
+          "14:00",
+          "19:50"
         ]
       },
       "sessionVersions": {
-        "2026-12-01": {
-          "20:15": "VF"
+        "2026-12-02": {
+          "14:00": "VF",
+          "19:50": "VF"
+        },
+        "2026-12-03": {
+          "14:00": "VF",
+          "19:50": "VF"
+        },
+        "2026-12-04": {
+          "14:00": "VF",
+          "19:50": "VF"
+        },
+        "2026-12-05": {
+          "14:00": "VF",
+          "19:50": "VF"
+        },
+        "2026-12-06": {
+          "14:00": "VF",
+          "19:50": "VF"
+        },
+        "2026-12-07": {
+          "14:00": "VF",
+          "19:50": "VF"
+        },
+        "2026-12-08": {
+          "14:00": "VF",
+          "19:50": "VF"
         }
       },
       "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRLBRUO/2RR2WIAG.webp",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FR84T4I/CLGPUBN5.webp",
+      "posterNote": "Affiche du film (billetterie)"
+    },
+    {
+      "id": "asterix-le-royaume-de-nubie",
+      "title": "Astérix : Le Royaume de Nubie",
+      "genre": "Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
+      "duration": "1 h 26",
+      "director": "Alexandre Heboyan",
+      "press": null,
+      "audience": null,
+      "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
+      "sessions": {
+        "2026-12-02": [
+          "14:40",
+          "16:40",
+          "20:30"
+        ],
+        "2026-12-03": [
+          "16:40",
+          "20:30"
+        ],
+        "2026-12-04": [
+          "16:40",
+          "20:30"
+        ],
+        "2026-12-05": [
+          "14:40",
+          "16:40",
+          "20:30"
+        ],
+        "2026-12-06": [
+          "14:40",
+          "16:40",
+          "20:30"
+        ],
+        "2026-12-07": [
+          "16:40",
+          "20:30"
+        ],
+        "2026-12-08": [
+          "16:40",
+          "20:30"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-02": {
+          "14:40": "VF",
+          "16:40": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-03": {
+          "16:40": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-04": {
+          "16:40": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-05": {
+          "14:40": "VF",
+          "16:40": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-06": {
+          "14:40": "VF",
+          "16:40": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-07": {
+          "16:40": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-08": {
+          "16:40": "VF",
+          "20:30": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
+      "posterNote": "Affiche du film (billetterie)"
+    },
+    {
+      "id": "claude",
+      "title": "Claude",
+      "genre": "Comédie, Familial",
+      "duration": "1 h 30",
+      "director": "Clément Michel",
+      "press": "2,8",
+      "audience": "3,4",
+      "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer.",
+      "sessions": {
+        "2026-12-02": [
+          "14:55",
+          "20:30"
+        ],
+        "2026-12-03": [
+          "14:55",
+          "20:30"
+        ],
+        "2026-12-04": [
+          "14:55",
+          "20:30"
+        ],
+        "2026-12-05": [
+          "14:55",
+          "20:30"
+        ],
+        "2026-12-06": [
+          "14:55",
+          "20:30"
+        ],
+        "2026-12-07": [
+          "14:55",
+          "20:30"
+        ],
+        "2026-12-08": [
+          "14:55",
+          "20:30"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-02": {
+          "14:55": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-03": {
+          "14:55": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-04": {
+          "14:55": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-05": {
+          "14:55": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-06": {
+          "14:55": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-07": {
+          "14:55": "VF",
+          "20:30": "VF"
+        },
+        "2026-12-08": {
+          "14:55": "VF",
+          "20:30": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
+      "posterNote": "Affiche du film (billetterie)",
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038378.html"
+    },
+    {
+      "id": "demain-je-tombe-amoureux",
+      "title": "Demain je tombe amoureux",
+      "genre": "Comédie",
+      "duration": "1 h 47",
+      "director": "Martin Provost",
+      "press": null,
+      "audience": null,
+      "synopsis": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une élève l'interroge sur ses propres sentiments. Émile est-il toujours amoureux de sa femme ? Incapable de répondre, il découvre, une fois rentré chez lui, que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Deux rencontres et une retrouvaille vont alors l'aider à se réinventer.",
+      "sessions": {
+        "2026-12-02": [
+          "16:50"
+        ],
+        "2026-12-03": [
+          "14:15",
+          "16:50"
+        ],
+        "2026-12-04": [
+          "14:15",
+          "16:50"
+        ],
+        "2026-12-05": [
+          "16:50"
+        ],
+        "2026-12-06": [
+          "16:50"
+        ],
+        "2026-12-07": [
+          "16:50"
+        ],
+        "2026-12-08": [
+          "14:15",
+          "16:50"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-02": {
+          "16:50": "VF"
+        },
+        "2026-12-03": {
+          "14:15": "VF",
+          "16:50": "VF"
+        },
+        "2026-12-04": {
+          "14:15": "VF",
+          "16:50": "VF"
+        },
+        "2026-12-05": {
+          "16:50": "VF"
+        },
+        "2026-12-06": {
+          "16:50": "VF"
+        },
+        "2026-12-07": {
+          "16:50": "VF"
+        },
+        "2026-12-08": {
+          "14:15": "VF",
+          "16:50": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FRYND09/V7L7YV7U.webp",
       "posterNote": "Affiche du film (billetterie)"
     },
     {
@@ -949,7 +882,7 @@
       "director": "Stéphanie Pillonca",
       "press": null,
       "audience": null,
-      "synopsis": "Dans un charmant village de campagne, Louise, la cinquantaine, revient seule dans sa maison natale pour la vider. Entre les retrouvailles avec ses amis d'enfance, la beauté de la nature, les passages de ses enfants et de son mari, et la complicité renaissante avec Marc, son amour de jeunesse, elle se découvre portée vers un nouvel élan : se réinventer, interroger ses désirs, se réconcilier avec soi-même. Une étape de vie charnière où toutes les femmes peuvent choisir d'avancer, s'autoriser à rebondir et ouvrir un nouveau chapitre vers l'avenir.",
+      "synopsis": "Dans un charmant village de campagne, Louise, la cinquantaine, revient seule dans sa maison natale pour la vider. Entre les retrouvailles avec ses amis d’enfance, la beauté de la nature, les passages de ses enfants et de son mari, et la complicité renaissante avec Marc, son amour de jeunesse, elle se découvre portée vers un nouvel élan : se réinventer, interroger ses désirs, se réconcilier avec soi-même. Une étape de vie charnière où toutes les femmes peuvent choisir d’avancer, s’autoriser à rebondir et ouvrir un nouveau chapitre vers l’avenir.",
       "sessions": {
         "2026-12-07": [
           "20:00"
@@ -961,7 +894,142 @@
         }
       },
       "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
-      "poster": "https://images.monnaie-services.com/movie_poster/120/FRLS5WU/594MYMMM.webp",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FRLS5WU/K2JJ2IAG.webp",
+      "posterNote": "Affiche du film (billetterie)"
+    },
+    {
+      "id": "changer-l-eau-des-fleurs",
+      "title": "Changer l'eau des fleurs",
+      "genre": "Drame",
+      "duration": "2 h 12",
+      "director": "Jean-Pierre Jeunet",
+      "press": null,
+      "audience": null,
+      "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
+      "sessions": {
+        "2026-12-09": [
+          "20:20"
+        ],
+        "2026-12-10": [
+          "20:20"
+        ],
+        "2026-12-11": [
+          "20:20"
+        ],
+        "2026-12-12": [
+          "20:20"
+        ],
+        "2026-12-13": [
+          "20:20"
+        ],
+        "2026-12-14": [
+          "20:20"
+        ],
+        "2026-12-15": [
+          "20:20"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-09": {
+          "20:20": "VF"
+        },
+        "2026-12-10": {
+          "20:20": "VF"
+        },
+        "2026-12-11": {
+          "20:20": "VF"
+        },
+        "2026-12-12": {
+          "20:20": "VF"
+        },
+        "2026-12-13": {
+          "20:20": "VF"
+        },
+        "2026-12-14": {
+          "20:20": "VF"
+        },
+        "2026-12-15": {
+          "20:20": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FRSR6ZF/2IUZ05CQ.webp",
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
+      "posterNote": "Affiche du film (billetterie)"
+    },
+    {
+      "id": "somnambule",
+      "title": "Somnambule",
+      "genre": "Comédie",
+      "duration": "1 h 32",
+      "director": "Tarek Boudali",
+      "press": null,
+      "audience": null,
+      "synopsis": "Adam est somnambule : dès qu'il s'endort, il change totalement de personnalité... et fait des folies. Un matin, en se réveillant, il voit Estelle, la fille de son patron, ligotée dans sa salle de bain. Il n'a aucun souvenir de ce qui s'est passé. Poursuivi par la police, il doit résoudre ce mystère pour ne pas finir en prison.",
+      "sessions": {
+        "2026-12-12": [
+          "18:30"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-12": {
+          "18:30": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FRMXVM7/J7OF1XRE.webp",
+      "posterNote": "Affiche du film (billetterie)"
+    },
+    {
+      "id": "dune-troisieme-partie",
+      "title": "Dune : Troisième partie",
+      "genre": "Science-Fiction, Aventure, Action",
+      "duration": "2 h 30",
+      "director": "Denis Villeneuve",
+      "press": null,
+      "audience": null,
+      "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+      "sessions": {
+        "2026-12-15": [
+          "20:00"
+        ],
+        "2026-12-16": [
+          "20:00"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-15": {
+          "20:00": "VF"
+        },
+        "2026-12-16": {
+          "20:00": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FRI7FBI/RCY3ZFW0.webp",
+      "posterNote": "Affiche du film (billetterie)"
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "Avengers : Doomsday",
+      "genre": "Action, Aventure, Science-Fiction",
+      "duration": "2 h 30",
+      "director": "Joe Russo, Anthony Russo",
+      "press": null,
+      "audience": null,
+      "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "sessions": {
+        "2026-12-16": [
+          "19:55"
+        ]
+      },
+      "sessionVersions": {
+        "2026-12-16": {
+          "19:55": "VF"
+        }
+      },
+      "source": "https://www.ticketingcine.com/cine/99S05SBN.html",
+      "poster": "https://images.monnaie-services.com/movie_poster/120/FRLJKKR/1WQ5MN5C.webp",
       "posterNote": "Affiche du film (billetterie)"
     }
   ]
